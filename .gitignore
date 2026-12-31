@@ -1,0 +1,24 @@
+# Only the current portfolio belongs in this repository.
+/*
+!/.gitignore
+!/studio/
+/studio/*
+!/studio/index.html
+!/studio/*.css
+!/studio/*.js
+!/studio/*.cjs
+!/studio/README.md
+!/studio/jagath.vcf
+!/studio/jagathkrishnan_resume_final.docx
+!/studio/assets/
+/studio/assets/*
+!/studio/assets/*.ttf
+!/studio/assets/*-license.txt
+!/studio/assets/side-profile.png
+!/studio/assets/gallery.jpg
+!/studio/assets/structure.jpg
+!/studio/assets/exposure.jpg
+!/studio/assets/stair.jpg
+!/studio/assets/passage.jpg
+!/studio/assets/lake.jpg
+!/studio/assets/share.jpg
