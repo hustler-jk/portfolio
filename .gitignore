@@ -1,6 +1,7 @@
 # Only the current portfolio belongs in this repository.
 /*
 !/.gitignore
+!/vercel.json
 !/studio/
 /studio/*
 !/studio/index.html
