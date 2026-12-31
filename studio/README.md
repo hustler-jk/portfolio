@@ -26,13 +26,6 @@ Hold the portrait on the first slide to view its particles. Use the arrows, swip
 - edition.js handles the sampled particle portrait, clock and link motion.
 - All three résumé links download the original `jagathkrishnan_resume_final.docx`. Its contact details are preserved separately from the site's email links.
 
-## Illustration
-
-Saved as assets/side-profile.png using the built-in image generation tool. Text prompt used for the silhouette
-
-> Create a personalized photographic silhouette based very specifically on the same young man shown in the three supplied portrait references. He wants a plausible approximation of himself in side view for his portfolio masthead. Use the front outdoor portrait as main reference for his head proportions and hair, the candid laughing three-quarter view for cheek fullness, forehead, short chin beard, glasses, hair, nose and collar shape, the selfie for hair texture and the rectangular glasses. Turn him to an exact 90 degree left-facing profile with lips resting closed, gaze forward, chin level, relaxed, not smiling. Do not reproduce any of the original poses or backgrounds. Preserve HIS natural proportions, natural fullness from the cheek to the rounded jaw, small amount of unshaven stubble below the chin, his naturally rounded nose, lip contour, his short straight-ish thick hair brushed across the top of the head with uneven natural loose wisps falling towards the forehead, tidier shorter sides, slim rectangular eyeglasses and the open collar of his casual shirt. Keep the natural shape of his neck and sloped shoulders. Avoid a model's sharp jawline, high pompadour, dramatic curls, hood, suit or high collar. 
-> Style: dramatic backlit black silhouette on an absolutely plain pure white studio background. Ultra dark and anonymous, only the OUTER outline must read. Face, temples, eyes, ears, and shirt all in opaque near-total black shadow, NO visible facial details or recognizable skin. Thin white negative spaces at the glasses bridge and through the rim where they extend past his profile, restrained hair strand detail along the silhouette edge, a subtle edge texture of his short chin beard. Impeccable natural photographic quality like a high-end fashion campaign. No cartoon. No text. 
-> Composition: square image, a single bust facing LEFT. Show his entire head with the highest hair about 8% down from the top edge. Tip of nose about 23% from the left edge of the image and back of head about 76% from left. Bottom of his chin about 60 percent down the frame. His upper chest and shoulders extend off the bottom edge. Keep the surrounding field pure white with no vignetting or shading for website multiply compositing. No border, no logos.
 
 ## Photography
 
